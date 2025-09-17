@@ -6,7 +6,8 @@ Agile handoff is the transfer of information and work in the development phase a
 ## Are Self-Handoffs the same?
 On the other hand, Agile self-handoff occurs every time you stop coding; the work is going to your future self, so good self-handoff would be: * adding commits 
 * a to-do list 
-* taking notes on README.md 
+* taking notes on README.md
+
 Just as Agile handoffs, Agile self-handoffs have their negative aspects too if they're 'bad'. Those bad aspects consist of messy code, messy tabs, and unrecognized errors [just as Dr. Cumbie says.](https://github.com/barrycumbie/stunning-octo-fortnight-hello-express/wiki/Agile:-Handoffs) [Joshua Kerievsky states](https://www.linkedin.com/pulse/handoffs-good-bad-joshua-kerievsky/), "Handoffs themselves aren't intrinsically bad. They just need to be fast. Actively eliminate any and all handoffs that are consistently slow." This statement works for handoffs and self-handoffs because on one hand, already having todos ready for the next time you code keeps the productivity flowing, and on the other hand, having unorganized code, with no todos, can slow progress. 
 ## What Do I Think?
 Overall, anyone who plans on being a developer should practice self-handoffs and handoffs in Agile because it'll future self and teammates in the long run. 
