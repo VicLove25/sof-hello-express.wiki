@@ -4,7 +4,9 @@ I was able to minimize these problems by adding comments to my code before closi
 ## So, what is Agile self-handoff or Agile handoff? 
 Agile handoff is the transfer of information and work in the development phase and is good for efficient collaboration, but could also be detrimental. According to [Naked Agility](https://nkdagility.com/resources/blog/why-handoffs-are-killing-your-agility/), handoffs create inefficiencies, reduce quality, and destroy agility. The reason is that context is being lost and delays happen every time code is transferred, and quality is reduced. Although it may seem that Agile handoffs are negative, it is all based on trying and testing it out for yourself. I personally think that if you have a team with great chemistry, then agile handoffs could be beneficial and promote better productivity. 
 ## Are Self-Handoffs the same?
-On the other hand, Agile self-handoff occurs every time you stop coding; the work is going to your future self, so good self-handoff would be: * adding commits 
+On the other hand, Agile self-handoff occurs every time you stop coding; the work is going to your future self, so good self-handoff would be: 
+
+* adding commits 
 * a to-do list 
 * taking notes on README.md
 
